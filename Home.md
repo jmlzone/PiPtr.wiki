@@ -11,4 +11,4 @@ git push origin master
 
 I would like to set up some time to talk about how to structure the different processes for the overall project.
 
-![](https://github.com/jmlzone/PiPtr/doc/about.pdf)
+![](https://github.com/jmlzone/PiPtr/doc/Screenshot 2017-04-28 at 10.40.36 PM.png)
